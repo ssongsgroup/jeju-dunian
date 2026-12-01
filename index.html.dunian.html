@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jeju Dunian · 제주 언어교환 커뮤니티</title>
+<style>
+  :root { --sky:#1f7be8; --sky2:#58b2ff; --sun:#ffd83d; --ink:#1d2a3a; --soft:#56657a; --paper:#fffaf0; --white:#fff; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; background:var(--paper); color:var(--ink); line-height:1.75; font-size:17px;
+    font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif; -webkit-text-size-adjust:100%; }
+  .wrap { max-width:680px; margin:0 auto; padding:0 24px; }
+  section { padding:72px 0; }
+  h2 { font-size:1.6rem; margin:0 0 8px; line-height:1.35; }
+  .en { color:var(--soft); font-size:.95rem; }
+  p { margin:0; }
+
+  .hero { background:linear-gradient(180deg,var(--sky) 0%,var(--sky2) 100%); color:#fff; text-align:center; padding:72px 0 88px; }
+  .logo { font-family:"Nanum Pen Script","Gaegu","Segoe Print","Comic Sans MS",cursive; font-weight:700;
+    font-size:clamp(3.4rem,17vw,5.6rem); line-height:1; display:inline-block; padding:14px 30px; margin:0 0 20px;
+    border:5px solid var(--sun); border-radius:50%; transform:rotate(-3deg); text-shadow:0 3px 10px rgba(0,60,140,.3); }
+  .tag { font-size:1.1rem; margin:0 0 30px; opacity:.95; }
+  .bubbles { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin:0 0 40px; }
+  .bubbles span { background:var(--white); color:var(--ink); border-radius:999px; padding:8px 18px; font-weight:700; font-size:.95rem; }
+  .bubbles span:nth-child(1){background:#ffe9c9} .bubbles span:nth-child(2){background:#ffd6ea}
+  .bubbles span:nth-child(3){background:#c8f2e6} .bubbles span:nth-child(4){background:#e3d4ff}
+  .join { display:inline-block; background:var(--sun); color:var(--ink); text-decoration:none; font-weight:800; font-size:1.25rem;
+    padding:16px 40px; border-radius:14px 22px 14px 24px; box-shadow:0 6px 0 rgba(0,0,0,.15); transition:transform .15s; }
+  .join:hover { transform:translateY(-2px); }
+  :focus-visible { outline:3px solid var(--ink); outline-offset:3px; }
+
+  .cards { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:28px; }
+  .card { background:var(--white); border-radius:18px; padding:20px 16px; box-shadow:0 2px 10px rgba(30,80,140,.08); }
+  .card b { display:block; font-size:1.05rem; margin:4px 0; }
+  .card span { font-size:2rem; }
+  .checks { list-style:none; padding:0; margin:26px 0 0; display:grid; gap:14px; }
+  .checks li { background:var(--white); border-left:6px solid var(--sun); border-radius:10px; padding:14px 16px; }
+  .checks b { display:block; }
+  .alt { background:#e9f4ff; }
+  dl { margin:26px 0 0; }
+  dl div { display:grid; grid-template-columns:5.5em 1fr; gap:10px; padding:14px 0; border-bottom:1px solid rgba(31,123,232,.2); }
+  dt { color:var(--soft); } dd { margin:0; font-weight:700; }
+  .final { text-align:center; background:linear-gradient(180deg,var(--sky2),var(--sky)); color:#fff; }
+  .final .en { color:#eaf4ff; margin:6px 0 28px; }
+  footer { text-align:center; padding:28px 24px 48px; color:var(--soft); font-size:.9rem; }
+  @media (max-width:480px){ body{font-size:16px} section{padding:56px 0} .cards{gap:10px} dl div{grid-template-columns:4.5em 1fr} }
+  @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+</style>
+</head>
+<body>
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="logo">Jeju<br>Dunian</div>
+      <p class="tag">A Community for Global Connection in Jeju.<br>제주에서 만나는 전 세계 친구들 🌏</p>
+      <div class="bubbles"><span>💬 Talk</span><span>🎉 Fun</span><span>⛰️ Explore</span><span>🌍 Cultural Exchange</span></div>
+      <a class="join" data-apply href="#" target="_blank" rel="noopener noreferrer">Join Us! 신청하기</a>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>전 세계 사람들을 제주에서 만나요</h2>
+      <p class="en">Connect with new people from all over the world, right here in Jeju.</p>
+      <p style="margin-top:20px">Jeju Dunian은 언어와 문화를 나누고 싶은 사람들이 모이는 언어교환 커뮤니티예요. 서로의 언어로 이야기하고, 즐겁게 어울리고, 제주를 함께 둘러보며 자연스럽게 친구가 돼요. 🌼</p>
+      <div class="cards">
+        <div class="card"><span>💬</span><b>Talk</b><p>자유로운 대화<br><span class="en" style="font-size:.9rem">Chat in any language</span></p></div>
+        <div class="card"><span>🎉</span><b>Fun</b><p>함께 즐기는 시간<br><span class="en" style="font-size:.9rem">Have fun together</span></p></div>
+        <div class="card"><span>⛰️</span><b>Explore</b><p>제주 곳곳 탐방<br><span class="en" style="font-size:.9rem">Discover Jeju together</span></p></div>
+        <div class="card"><span>🌍</span><b>Cultural Exchange</b><p>언어와 문화 나누기<br><span class="en" style="font-size:.9rem">Swap languages &amp; cultures</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <h2>이런 것들을 함께 해요</h2>
+      <p class="en">What you can expect</p>
+      <ul class="checks">
+        <li><b>✅ 자유로운 주제별 대화</b><span class="en">Free &amp; topic-based conversations</span></li>
+        <li><b>✅ 문화 교류</b><span class="en">Cultural exchange</span></li>
+        <li><b>✅ 제주 로컬 경험</b><span class="en">Local experiences in Jeju</span></li>
+        <li><b>✅ 그리고 더 많은 것들!</b><span class="en">and More!</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>모임 안내</h2>
+      <p class="en">Details</p>
+      <dl>
+        <div><dt>🗓 일시</dt><dd>곧 공지됩니다 / Coming soon</dd></div>
+        <div><dt>📍 장소</dt><dd>제주 / Jeju</dd></div>
+        <div><dt>📝 신청</dt><dd>아래 버튼의 신청서 작성 후 개별 연락 / Apply with the form, we will contact you</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <h2>Join Us! 함께해요 🌼</h2>
+      <p class="en">신청서는 몇 분이면 작성할 수 있어요.<br>It only takes a few minutes to apply.</p>
+      <a class="join" data-apply href="#" target="_blank" rel="noopener noreferrer">Join Us! 신청하기</a>
+    </div>
+  </section>
+</main>
+<footer>© Jeju Dunian 🌏</footer>
+<script>
+  var FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLScMfZhve3RPGVDE0RCsGCJFtholU6keggHB3ZGlVto4uve9RQ/viewform";
+  document.querySelectorAll("a[data-apply]").forEach(function (a) { a.href = FORM_URL; });
+</script>
+</body>
+</html>
